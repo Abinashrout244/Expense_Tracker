@@ -1,0 +1,6 @@
+{
+  "name": "Personal Finance & Expense Tracker",
+  "description": "A premium, production-quality offline Personal Finance & Expense Tracker featuring accounts, budgets, goals, investments, and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
